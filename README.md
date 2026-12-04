@@ -134,6 +134,13 @@ ds-work/
 │   │   ├── setup_and_verify.py                # Automated test & verification script
 │   │   └── README.md                          # Comprehensive session walkthrough & sorting guide
 │   │
+│   ├── session-07-aggregate-functions/        # Session 7: Aggregate Functions
+│   │   ├── session_07_aggregate_functions.ipynb # Executed interactive notebook
+│   │   ├── tiffin_aggregates.sql              # Deliverable SQL script (COUNT, SUM, AVG, MIN, MAX, COALESCE)
+│   │   ├── solution.sql                       # Complete SQL script (DDL, seed data, UPDATE, aggregates)
+│   │   ├── setup_and_verify.py                # Automated test & verification script
+│   │   └── README.md                          # Comprehensive session walkthrough & NULL-handling guide
+│   │
 │   ├── session-08-group-by-and-having/        # Session 8: GROUP BY + HAVING
 │   │   ├── session_08_group_by_and_having.ipynb # Executed interactive notebook
 │   │   ├── solution.sql                       # Complete SQL script (GROUP BY, HAVING, Aggregations)

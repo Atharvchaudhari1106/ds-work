@@ -16,6 +16,7 @@ All sessions follow an **`.ipynb`-first** interactive format with pre-rendered r
 | **Session 4** | [SELECT Statement Basics](session-04-select-statement-basics/README.md) | [`session_04_select_statement_basics.ipynb`](session-04-select-statement-basics/session_04_select_statement_basics.ipynb) <br> [`solution.sql`](session-04-select-statement-basics/solution.sql) | ✅ Completed (Executed) |
 | **Session 5** | [WHERE Clause + LIKE](session-05-where-clause-and-like/README.md) | [`session_05_where_clause_and_like.ipynb`](session-05-where-clause-and-like/session_05_where_clause_and_like.ipynb) <br> [`solution.sql`](session-05-where-clause-and-like/solution.sql) | ✅ Completed (Executed) |
 | **Session 6** | [ORDER BY + Sorting](session-06-order-by-and-sorting/README.md) | [`session_06_order_by_and_sorting.ipynb`](session-06-order-by-and-sorting/session_06_order_by_and_sorting.ipynb) <br> [`solution.sql`](session-06-order-by-and-sorting/solution.sql) | ✅ Completed (Executed) |
+| **Session 7** | [Aggregate Functions](session-07-aggregate-functions/README.md) | [`session_07_aggregate_functions.ipynb`](session-07-aggregate-functions/session_07_aggregate_functions.ipynb) <br> [`tiffin_aggregates.sql`](session-07-aggregate-functions/tiffin_aggregates.sql) <br> [`solution.sql`](session-07-aggregate-functions/solution.sql) | ✅ Completed (Executed) |
 | **Session 8** | [GROUP BY + HAVING](session-08-group-by-and-having/README.md) | [`session_08_group_by_and_having.ipynb`](session-08-group-by-and-having/session_08_group_by_and_having.ipynb) <br> [`solution.sql`](session-08-group-by-and-having/solution.sql) | ✅ Completed (Executed) |
 | **Session 9** | [JOINS - Part 1](session-09-joins-part-1/README.md) | [`session_09_joins_part_1.ipynb`](session-09-joins-part-1/session_09_joins_part_1.ipynb) <br> [`solution.sql`](session-09-joins-part-1/solution.sql) | ✅ Completed (Executed) |
 | **Session 10** | [JOINS - Part 2](session-10-joins-part-2/README.md) | [`session_10_joins_part_2.ipynb`](session-10-joins-part-2/session_10_joins_part_2.ipynb) <br> [`solution.sql`](session-10-joins-part-2/solution.sql) | ✅ Completed (Executed) |
@@ -78,6 +79,14 @@ assignment-2/
 │   ├── setup_and_verify.py                    # Automated test runner
 │   ├── sorting_app.db                         # Pre-built SQLite database
 │   └── README.md                              # Complete task walkthrough & sorting guide
+│
+├── session-07-aggregate-functions/            # Session 7: Aggregate Functions
+│   ├── session_07_aggregate_functions.ipynb   # Interactive executed notebook (tiffin_orders)
+│   ├── tiffin_aggregates.sql                  # Deliverable SQL script with saved result comments
+│   ├── solution.sql                           # Complete SQL script (DDL, seed data, UPDATE, aggregates)
+│   ├── setup_and_verify.py                    # Automated test runner
+│   ├── tiffin_orders.db                       # Pre-built SQLite database
+│   └── README.md                              # Complete task walkthrough & NULL-handling guide
 │
 ├── session-08-group-by-and-having/            # Session 8: GROUP BY + HAVING
 │   ├── session_08_group_by_and_having.ipynb   # Interactive executed notebook (Tasks 1-5)
@@ -192,6 +201,9 @@ python assignment-2/session-05-where-clause-and-like/setup_and_verify.py
 
 # Verify Session 6
 python assignment-2/session-06-order-by-and-sorting/setup_and_verify.py
+
+# Verify Session 7
+python assignment-2/session-07-aggregate-functions/setup_and_verify.py
 
 # Verify Session 8
 python assignment-2/session-08-group-by-and-having/setup_and_verify.py

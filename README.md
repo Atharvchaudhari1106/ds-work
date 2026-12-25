@@ -351,13 +351,19 @@ ds-work/
 │   │   ├── lasso_alpha_sweep.png              # 2-panel Lasso alpha sweep
 │   │   ├── mpg_lasso.joblib                   # Saved best Lasso model
 │   │   └── README.md                          # Session 9 summary and results
-│   └── Session-10/                            # Classification Part 1 (Logistic Regression)
-│       ├── coaching_logistic.ipynb            # Executed notebook (Tasks 1–4)
-│       ├── coaching_results.csv               # 400-row coaching class dataset
-│       ├── odds_table.csv                     # Log-odds coefficients & odds ratios
-│       ├── sigmoid_curve.png                  # S-curve with 0.3, 0.5, 0.7 thresholds
-│       ├── band_model.joblib                  # Saved 3-class result_band model
-│       └── README.md                          # Session 10 summary and results
+│   ├── Session-10/                            # Classification Part 1 (Logistic Regression)
+│   │   ├── coaching_logistic.ipynb            # Executed notebook (Tasks 1–4)
+│   │   ├── coaching_results.csv               # 400-row coaching class dataset
+│   │   ├── odds_table.csv                     # Log-odds coefficients & odds ratios
+│   │   ├── sigmoid_curve.png                  # S-curve with 0.3, 0.5, 0.7 thresholds
+│   │   ├── band_model.joblib                  # Saved 3-class result_band model
+│   │   └── README.md                          # Session 10 summary and results
+│   └── Session-11/                            # Classification Part 2 (KNN + Naive Bayes)
+│       ├── knn_nb_digits.ipynb                # Executed notebook (Tasks 1–4)
+│       ├── knn_errors.png                     # 10 misclassified handwritten digits
+│       ├── k_vs_accuracy.png                  # Euclidean vs Manhattan validation curves
+│       ├── digit_model_compare.csv            # NB vs Best KNN accuracy & timing
+│       └── README.md                          # Session 11 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

@@ -10,3 +10,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **02** | **Core ML Concepts** | [📂 Session 02](./Session-02/) | ✅ Completed |
 | **03** | **Data Preprocessing (Part 1: Missing Values & Encoding)** | [📂 Session 03](./Session-03/) | ✅ Completed |
 | **04** | **Data Preprocessing (Part 2: Scaling, Selection, Outliers)** | [📂 Session 04](./Session-04/) | ✅ Completed |
+| **05** | **Regression Algorithms (Part 1: Regression Foundations)** | [📂 Session 05](./Session-05/) | ✅ Completed |

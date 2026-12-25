@@ -304,16 +304,22 @@ ds-work/
 │   │   ├── bike_prep_train.csv                # ColumnTransformer train output (0 NaNs)
 │   │   ├── bike_prep_test.csv                 # ColumnTransformer test output (0 NaNs)
 │   │   └── README.md                          # Session 3 summary and results
-│   └── Session-04/                            # Data Preprocessing Part 2 (Scaling, Selection, Outliers)
-│       ├── bike_scaling_selection.ipynb       # Executed notebook (Tasks 1–4)
-│       ├── bike_capped_train.csv              # IQR-capped training split
-│       ├── bike_capped_test.csv               # IQR-capped test split
-│       ├── scaling_compare.png                # 2×3 histogram comparison grid
-│       ├── selected_features.csv              # 3-method feature selection table
-│       ├── bike_ready_train.csv               # Final 5-feature train matrix
-│       ├── bike_ready_test.csv                # Final 5-feature test matrix
-│       ├── bike_prep_pipeline.joblib          # Serialized StandardScaler + RFE pipeline
-│       └── README.md                          # Session 4 summary and results
+│   ├── Session-04/                            # Data Preprocessing Part 2 (Scaling, Selection, Outliers)
+│   │   ├── bike_scaling_selection.ipynb       # Executed notebook (Tasks 1–4)
+│   │   ├── bike_capped_train.csv              # IQR-capped training split
+│   │   ├── bike_capped_test.csv               # IQR-capped test split
+│   │   ├── scaling_compare.png                # 2×3 histogram comparison grid
+│   │   ├── selected_features.csv              # 3-method feature selection table
+│   │   ├── bike_ready_train.csv               # Final 5-feature train matrix
+│   │   ├── bike_ready_test.csv                # Final 5-feature test matrix
+│   │   ├── bike_prep_pipeline.joblib          # Serialized StandardScaler + RFE pipeline
+│   │   └── README.md                          # Session 4 summary and results
+│   └── Session-05/                            # Regression Algorithms Part 1 (Foundations)
+│       ├── society_regression.ipynb           # Executed notebook (Tasks 1–4)
+│       ├── society_units.csv                  # 300-row housing society dataset
+│       ├── area_vs_units.png                  # Scatter + OLS regression line plot
+│       ├── cost_curve.png                     # Manual MSE cost vs slope curve
+│       └── README.md                          # Session 5 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

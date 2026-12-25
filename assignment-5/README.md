@@ -15,3 +15,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **07** | **Regression Model Evaluation** | [📂 Session 07](./Session-07/) | ✅ Completed |
 | **08** | **Regression Algorithms (Part 3: Polynomial Regression)** | [📂 Session 08](./Session-08/) | ✅ Completed |
 | **09** | **Regularization Techniques (Part 1: L1 & L2)** | [📂 Session 09](./Session-09/) | ✅ Completed |
+| **10** | **Classification Algorithms (Part 1: Introduction + Logistic Regression)** | [📂 Session 10](./Session-10/) | ✅ Completed |

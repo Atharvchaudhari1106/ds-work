@@ -344,13 +344,20 @@ ds-work/
 │   │   ├── coef_growth.csv                    # Max |coef_| for degrees 1–10
 │   │   ├── coef_growth.png                    # Log-scale coefficient growth chart
 │   │   └── README.md                          # Session 8 summary and results
-│   └── Session-09/                            # Regularization Techniques Part 1 (L1 & L2)
-│       ├── mpg_regularization.ipynb           # Executed notebook (Tasks 1–4)
-│       ├── regularization_compare.csv         # Linear vs Ridge vs Lasso vs ElasticNet
-│       ├── coef_shrinkage.png                 # Sorted |coef_| + 1e-6 log-scale plot
-│       ├── lasso_alpha_sweep.png              # 2-panel Lasso alpha sweep
-│       ├── mpg_lasso.joblib                   # Saved best Lasso model
-│       └── README.md                          # Session 9 summary and results
+│   ├── Session-09/                            # Regularization Techniques Part 1 (L1 & L2)
+│   │   ├── mpg_regularization.ipynb           # Executed notebook (Tasks 1–4)
+│   │   ├── regularization_compare.csv         # Linear vs Ridge vs Lasso vs ElasticNet
+│   │   ├── coef_shrinkage.png                 # Sorted |coef_| + 1e-6 log-scale plot
+│   │   ├── lasso_alpha_sweep.png              # 2-panel Lasso alpha sweep
+│   │   ├── mpg_lasso.joblib                   # Saved best Lasso model
+│   │   └── README.md                          # Session 9 summary and results
+│   └── Session-10/                            # Classification Part 1 (Logistic Regression)
+│       ├── coaching_logistic.ipynb            # Executed notebook (Tasks 1–4)
+│       ├── coaching_results.csv               # 400-row coaching class dataset
+│       ├── odds_table.csv                     # Log-odds coefficients & odds ratios
+│       ├── sigmoid_curve.png                  # S-curve with 0.3, 0.5, 0.7 thresholds
+│       ├── band_model.joblib                  # Saved 3-class result_band model
+│       └── README.md                          # Session 10 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

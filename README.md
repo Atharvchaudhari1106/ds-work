@@ -284,6 +284,13 @@ ds-work/
 │
 ├── assignment-5/                              # Machine Learning Foundations Track
 │   ├── README.md                              # Assignment 5 overview and session index
+│   ├── Session-01/                            # Introduction to Machine Learning (no scikit-learn)
+│   │   ├── ml_intro_fest.ipynb                # Executed notebook (Tasks 1–4)
+│   │   ├── fest_registrations.csv             # 300-row college-fest dataset
+│   │   ├── fest_pipeline.py                   # Modular ML pipeline (ThresholdModel)
+│   │   ├── fest_model.json                    # Saved best model parameters
+│   │   ├── predict_attendance.py              # CLI inference for 3 sample students
+│   │   └── README.md                          # Session 1 summary and results
 │   ├── Session-02/                            # Core ML Concepts (Bias-Variance Tradeoff)
 │   │   ├── core_ml_concepts.ipynb             # Executed notebook (Tasks 1–4)
 │   │   ├── degree_rmse.csv                    # Degree 1–10 train & validation RMSE table

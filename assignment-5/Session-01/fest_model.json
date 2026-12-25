@@ -1,0 +1,14 @@
+{
+  "model_type": "ThresholdModel",
+  "feature": "hostel_distance_km",
+  "threshold": 6.776768,
+  "direction": "<=",
+  "n_thresholds_searched": 100,
+  "train_accuracy": 0.690476,
+  "test_accuracy": 0.688889,
+  "rule_test_accuracy": 0.733333,
+  "all_model_test_accuracies": {
+    "hostel_distance_km": 0.688889,
+    "reg_days_before": 0.6
+  }
+}

@@ -21,3 +21,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **13** | **Classification Algorithms (Part 4: Random Forest)** | [📂 Session 13](./Session-13/) | ✅ Completed |
 | **14** | **Classification Algorithms (Part 5: Support Vector Machines)** | [📂 Session 14](./Session-14/) | ✅ Completed |
 | **15** | **Classification Algorithms (Part 6: Boosting)** | [📂 Session 15](./Session-15/) | ✅ Completed |
+| **16** | **Classification Evaluation Metrics (Part 1)** | [📂 Session 16](./Session-16/) | ✅ Completed |

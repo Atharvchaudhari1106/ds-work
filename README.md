@@ -388,14 +388,20 @@ ds-work/
 │   │   ├── kernel_boundaries.png              # 2D DecisionBoundaryDisplay comparison
 │   │   ├── svm_grid.csv                       # Manual 9-pair RBF tuning (no GridSearchCV)
 │   │   └── README.md                          # Session 14 summary and results
-│   └── Session-15/                            # Classification Part 6 (Boosting)
-│       ├── titanic_boosting.ipynb             # Executed notebook (Tasks 1–4)
-│       ├── titanic_ready.csv                  # Prepared 891-row Titanic dataset
-│       ├── adaboost_vs_stump.csv              # Stump vs AdaBoost comparison
-│       ├── gb_staged_accuracy.png             # 200-stage Gradient Boosting curve
-│       ├── boosting_compare.csv               # Tree vs RF vs AdaBoost vs GB
-│       ├── titanic_boost.joblib               # Saved best boosting model
-│       └── README.md                          # Session 15 summary and results
+│   ├── Session-15/                            # Classification Part 6 (Boosting)
+│   │   ├── titanic_boosting.ipynb             # Executed notebook (Tasks 1–4)
+│   │   ├── titanic_ready.csv                  # Prepared 891-row Titanic dataset
+│   │   ├── adaboost_vs_stump.csv              # Stump vs AdaBoost comparison
+│   │   ├── gb_staged_accuracy.png             # 200-stage Gradient Boosting curve
+│   │   ├── boosting_compare.csv               # Tree vs RF vs AdaBoost vs GB
+│   │   ├── titanic_boost.joblib               # Saved best boosting model
+│   │   └── README.md                          # Session 15 summary and results
+│   └── Session-16/                            # Classification Metrics Part 1 (UPI Fraud)
+│       ├── upi_fraud_metrics.ipynb            # Executed notebook (Tasks 1–4)
+│       ├── upi_fraud.csv                      # 6,000-row UPI fraud dataset (6.27% fraud)
+│       ├── upi_confusion.png                  # Side-by-side TN/FP/FN/TP heatmaps
+│       ├── fraud_metrics.csv                  # Verified manual vs sklearn metrics
+│       └── README.md                          # Session 16 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

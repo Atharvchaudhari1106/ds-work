@@ -297,13 +297,23 @@ ds-work/
 │   │   ├── bias_variance_curve.png            # Bias-variance tradeoff plot
 │   │   ├── overfit_check.csv                  # One-time test check (degrees 1, 2, 10)
 │   │   └── README.md                          # Session 2 summary and results
-│   └── Session-03/                            # Data Preprocessing Part 1 (Missing Values & Encoding)
-│       ├── bike_preprocessing.ipynb           # Executed notebook (Tasks 1–4)
-│       ├── bike_listings_raw.csv              # Raw 400-row dataset with outliers & NaNs
-│       ├── bike_encoded_train.csv             # Imputed + encoded training split
-│       ├── bike_prep_train.csv                # ColumnTransformer train output (0 NaNs)
-│       ├── bike_prep_test.csv                 # ColumnTransformer test output (0 NaNs)
-│       └── README.md                          # Session 3 summary and results
+│   ├── Session-03/                            # Data Preprocessing Part 1 (Missing Values & Encoding)
+│   │   ├── bike_preprocessing.ipynb           # Executed notebook (Tasks 1–4)
+│   │   ├── bike_listings_raw.csv              # Raw 400-row dataset with outliers & NaNs
+│   │   ├── bike_encoded_train.csv             # Imputed + encoded training split
+│   │   ├── bike_prep_train.csv                # ColumnTransformer train output (0 NaNs)
+│   │   ├── bike_prep_test.csv                 # ColumnTransformer test output (0 NaNs)
+│   │   └── README.md                          # Session 3 summary and results
+│   └── Session-04/                            # Data Preprocessing Part 2 (Scaling, Selection, Outliers)
+│       ├── bike_scaling_selection.ipynb       # Executed notebook (Tasks 1–4)
+│       ├── bike_capped_train.csv              # IQR-capped training split
+│       ├── bike_capped_test.csv               # IQR-capped test split
+│       ├── scaling_compare.png                # 2×3 histogram comparison grid
+│       ├── selected_features.csv              # 3-method feature selection table
+│       ├── bike_ready_train.csv               # Final 5-feature train matrix
+│       ├── bike_ready_test.csv                # Final 5-feature test matrix
+│       ├── bike_prep_pipeline.joblib          # Serialized StandardScaler + RFE pipeline
+│       └── README.md                          # Session 4 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

@@ -18,3 +18,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **10** | **Classification Algorithms (Part 1: Introduction + Logistic Regression)** | [📂 Session 10](./Session-10/) | ✅ Completed |
 | **11** | **Classification Algorithms (Part 2: KNN + Naive Bayes)** | [📂 Session 11](./Session-11/) | ✅ Completed |
 | **12** | **Classification Algorithms (Part 3: Decision Trees)** | [📂 Session 12](./Session-12/) | ✅ Completed |
+| **13** | **Classification Algorithms (Part 4: Random Forest)** | [📂 Session 13](./Session-13/) | ✅ Completed |

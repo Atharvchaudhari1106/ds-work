@@ -364,14 +364,23 @@ ds-work/
 │   │   ├── k_vs_accuracy.png                  # Euclidean vs Manhattan validation curves
 │   │   ├── digit_model_compare.csv            # NB vs Best KNN accuracy & timing
 │   │   └── README.md                          # Session 11 summary and results
-│   └── Session-12/                            # Classification Part 3 (Decision Trees)
-│       ├── penguin_tree.ipynb                 # Executed notebook (Tasks 1–4)
-│       ├── penguin_tree.png                   # Depth-3 decision tree diagram
-│       ├── gini_vs_entropy.csv                # 12-tree criterion & depth comparison
-│       ├── gini_vs_entropy.png                # Gini vs Entropy test accuracy plot
-│       ├── tree_importance.png                # Pruned tree feature importances
-│       ├── penguin_tree.joblib                # Saved pruned decision tree model
-│       └── README.md                          # Session 12 summary and results
+│   ├── Session-12/                            # Classification Part 3 (Decision Trees)
+│   │   ├── penguin_tree.ipynb                 # Executed notebook (Tasks 1–4)
+│   │   ├── penguin_tree.png                   # Depth-3 decision tree diagram
+│   │   ├── gini_vs_entropy.csv                # 12-tree criterion & depth comparison
+│   │   ├── gini_vs_entropy.png                # Gini vs Entropy test accuracy plot
+│   │   ├── tree_importance.png                # Pruned tree feature importances
+│   │   ├── penguin_tree.joblib                # Saved pruned decision tree model
+│   │   └── README.md                          # Session 12 summary and results
+│   └── Session-13/                            # Classification Part 4 (Random Forest)
+│       ├── tiffin_forest.ipynb                # Executed notebook (Tasks 1–4)
+│       ├── tiffin_orders.csv                  # 3,000-row Ahmedabad tiffin dataset
+│       ├── tree_vs_forest.csv                 # Single tree vs 100-tree forest
+│       ├── forest_tuning.csv                  # 16-combo OOB & test accuracy grid
+│       ├── forest_heatmap.png                 # Test accuracy heatmap
+│       ├── tiffin_importance.png              # Best OOB forest feature importances
+│       ├── tiffin_late_rf.joblib              # Saved best OOB Random Forest model
+│       └── README.md                          # Session 13 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

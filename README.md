@@ -381,13 +381,21 @@ ds-work/
 │   │   ├── tiffin_importance.png              # Best OOB forest feature importances
 │   │   ├── tiffin_late_rf.joblib              # Saved best OOB Random Forest model
 │   │   └── README.md                          # Session 13 summary and results
-│   └── Session-14/                            # Classification Part 5 (Support Vector Machines)
-│       ├── svm_kernels.ipynb                  # Executed notebook (Tasks 1–4)
-│       ├── svm_scaling.csv                    # Raw vs StandardScaler linear SVC
-│       ├── kernel_compare.csv                 # linear vs rbf vs poly comparison
-│       ├── kernel_boundaries.png              # 2D DecisionBoundaryDisplay comparison
-│       ├── svm_grid.csv                       # Manual 9-pair RBF tuning (no GridSearchCV)
-│       └── README.md                          # Session 14 summary and results
+│   ├── Session-14/                            # Classification Part 5 (Support Vector Machines)
+│   │   ├── svm_kernels.ipynb                  # Executed notebook (Tasks 1–4)
+│   │   ├── svm_scaling.csv                    # Raw vs StandardScaler linear SVC
+│   │   ├── kernel_compare.csv                 # linear vs rbf vs poly comparison
+│   │   ├── kernel_boundaries.png              # 2D DecisionBoundaryDisplay comparison
+│   │   ├── svm_grid.csv                       # Manual 9-pair RBF tuning (no GridSearchCV)
+│   │   └── README.md                          # Session 14 summary and results
+│   └── Session-15/                            # Classification Part 6 (Boosting)
+│       ├── titanic_boosting.ipynb             # Executed notebook (Tasks 1–4)
+│       ├── titanic_ready.csv                  # Prepared 891-row Titanic dataset
+│       ├── adaboost_vs_stump.csv              # Stump vs AdaBoost comparison
+│       ├── gb_staged_accuracy.png             # 200-stage Gradient Boosting curve
+│       ├── boosting_compare.csv               # Tree vs RF vs AdaBoost vs GB
+│       ├── titanic_boost.joblib               # Saved best boosting model
+│       └── README.md                          # Session 15 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

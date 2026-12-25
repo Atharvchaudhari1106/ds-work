@@ -358,12 +358,20 @@ ds-work/
 │   │   ├── sigmoid_curve.png                  # S-curve with 0.3, 0.5, 0.7 thresholds
 │   │   ├── band_model.joblib                  # Saved 3-class result_band model
 │   │   └── README.md                          # Session 10 summary and results
-│   └── Session-11/                            # Classification Part 2 (KNN + Naive Bayes)
-│       ├── knn_nb_digits.ipynb                # Executed notebook (Tasks 1–4)
-│       ├── knn_errors.png                     # 10 misclassified handwritten digits
-│       ├── k_vs_accuracy.png                  # Euclidean vs Manhattan validation curves
-│       ├── digit_model_compare.csv            # NB vs Best KNN accuracy & timing
-│       └── README.md                          # Session 11 summary and results
+│   ├── Session-11/                            # Classification Part 2 (KNN + Naive Bayes)
+│   │   ├── knn_nb_digits.ipynb                # Executed notebook (Tasks 1–4)
+│   │   ├── knn_errors.png                     # 10 misclassified handwritten digits
+│   │   ├── k_vs_accuracy.png                  # Euclidean vs Manhattan validation curves
+│   │   ├── digit_model_compare.csv            # NB vs Best KNN accuracy & timing
+│   │   └── README.md                          # Session 11 summary and results
+│   └── Session-12/                            # Classification Part 3 (Decision Trees)
+│       ├── penguin_tree.ipynb                 # Executed notebook (Tasks 1–4)
+│       ├── penguin_tree.png                   # Depth-3 decision tree diagram
+│       ├── gini_vs_entropy.csv                # 12-tree criterion & depth comparison
+│       ├── gini_vs_entropy.png                # Gini vs Entropy test accuracy plot
+│       ├── tree_importance.png                # Pruned tree feature importances
+│       ├── penguin_tree.joblib                # Saved pruned decision tree model
+│       └── README.md                          # Session 12 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

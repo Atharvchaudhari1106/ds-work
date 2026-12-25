@@ -1,0 +1,15 @@
+splitter,fold,fold_churn_rate,f1
+KFold (unshuffled),1,0.0875,0.2988505747126437
+KFold (unshuffled),2,0.185,0.5042735042735043
+KFold (unshuffled),3,0.16375,0.5702479338842975
+KFold (unshuffled),4,0.14125,0.53125
+KFold (unshuffled),5,0.1275,0.44594594594594594
+KFold (unshuffled),mean,0.14099999999999996,0.47011359176327827
+KFold (unshuffled),std,0.037074671272986366,0.10588501147523276
+StratifiedKFold (shuffled),1,0.14,0.5621621621621622
+StratifiedKFold (shuffled),2,0.14125,0.5257142857142857
+StratifiedKFold (shuffled),3,0.14125,0.4838709677419355
+StratifiedKFold (shuffled),4,0.14125,0.5360824742268041
+StratifiedKFold (shuffled),5,0.14125,0.5816326530612245
+StratifiedKFold (shuffled),mean,0.141,0.5378925085812825
+StratifiedKFold (shuffled),std,0.0005590169943749354,0.037323345694357225

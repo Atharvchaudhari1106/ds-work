@@ -402,12 +402,19 @@ ds-work/
 │   │   ├── upi_confusion.png                  # Side-by-side TN/FP/FN/TP heatmaps
 │   │   ├── fraud_metrics.csv                  # Verified manual vs sklearn metrics
 │   │   └── README.md                          # Session 16 summary and results
-│   └── Session-17/                            # Classification Metrics Part 2 (ROC / PR / Log Loss)
-│       ├── upi_fraud_curves.ipynb             # Executed notebook (Tasks 1–4)
-│       ├── fraud_roc.png                      # ROC curves with AUC + diagonal baseline
-│       ├── fraud_pr.png                       # PR curves with AP + no-skill baseline
-│       ├── fraud_eval_summary.csv             # Dummy vs LR vs RF + best_for column
-│       └── README.md                          # Session 17 summary and results
+│   ├── Session-17/                            # Classification Metrics Part 2 (ROC / PR / Log Loss)
+│   │   ├── upi_fraud_curves.ipynb             # Executed notebook (Tasks 1–4)
+│   │   ├── fraud_roc.png                      # ROC curves with AUC + diagonal baseline
+│   │   ├── fraud_pr.png                       # PR curves with AP + no-skill baseline
+│   │   ├── fraud_eval_summary.csv             # Dummy vs LR vs RF + best_for column
+│   │   └── README.md                          # Session 17 summary and results
+│   └── Session-18/                            # Model Evaluation Part 1 (Cross Validation)
+│       ├── recharge_cv.ipynb                  # Executed notebook (Tasks 1–4)
+│       ├── recharge_churn.csv                 # 4,000-row recharge churn dataset
+│       ├── holdout_f1.csv                     # Test F1 across seeds 0..4 + min/max/std
+│       ├── kfold_vs_stratified.csv            # KFold vs StratifiedKFold on sorted data
+│       ├── best_fold_choice.csv               # 3 vs 5 vs 10 fold CV selection
+│       └── README.md                          # Session 18 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

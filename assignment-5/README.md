@@ -23,3 +23,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **15** | **Classification Algorithms (Part 6: Boosting)** | [📂 Session 15](./Session-15/) | ✅ Completed |
 | **16** | **Classification Evaluation Metrics (Part 1)** | [📂 Session 16](./Session-16/) | ✅ Completed |
 | **17** | **Classification Evaluation Metrics (Part 2)** | [📂 Session 17](./Session-17/) | ✅ Completed |
+| **18** | **Model Evaluation & Improvement (Part 1: Cross Validation)** | [📂 Session 18](./Session-18/) | ✅ Completed |

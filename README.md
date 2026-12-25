@@ -396,12 +396,18 @@ ds-work/
 │   │   ├── boosting_compare.csv               # Tree vs RF vs AdaBoost vs GB
 │   │   ├── titanic_boost.joblib               # Saved best boosting model
 │   │   └── README.md                          # Session 15 summary and results
-│   └── Session-16/                            # Classification Metrics Part 1 (UPI Fraud)
-│       ├── upi_fraud_metrics.ipynb            # Executed notebook (Tasks 1–4)
-│       ├── upi_fraud.csv                      # 6,000-row UPI fraud dataset (6.27% fraud)
-│       ├── upi_confusion.png                  # Side-by-side TN/FP/FN/TP heatmaps
-│       ├── fraud_metrics.csv                  # Verified manual vs sklearn metrics
-│       └── README.md                          # Session 16 summary and results
+│   ├── Session-16/                            # Classification Metrics Part 1 (UPI Fraud)
+│   │   ├── upi_fraud_metrics.ipynb            # Executed notebook (Tasks 1–4)
+│   │   ├── upi_fraud.csv                      # 6,000-row UPI fraud dataset (6.27% fraud)
+│   │   ├── upi_confusion.png                  # Side-by-side TN/FP/FN/TP heatmaps
+│   │   ├── fraud_metrics.csv                  # Verified manual vs sklearn metrics
+│   │   └── README.md                          # Session 16 summary and results
+│   └── Session-17/                            # Classification Metrics Part 2 (ROC / PR / Log Loss)
+│       ├── upi_fraud_curves.ipynb             # Executed notebook (Tasks 1–4)
+│       ├── fraud_roc.png                      # ROC curves with AUC + diagonal baseline
+│       ├── fraud_pr.png                       # PR curves with AP + no-skill baseline
+│       ├── fraud_eval_summary.csv             # Dummy vs LR vs RF + best_for column
+│       └── README.md                          # Session 17 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

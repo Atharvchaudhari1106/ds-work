@@ -1,0 +1,3 @@
+preprocessing,test_accuracy,train_time_sec
+Raw (unscaled),0.951048951048951,0.35279760000048555
+StandardScaler,0.986013986013986,0.0014157000005070586

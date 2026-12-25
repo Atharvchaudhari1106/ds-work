@@ -372,15 +372,22 @@ ds-work/
 │   │   ├── tree_importance.png                # Pruned tree feature importances
 │   │   ├── penguin_tree.joblib                # Saved pruned decision tree model
 │   │   └── README.md                          # Session 12 summary and results
-│   └── Session-13/                            # Classification Part 4 (Random Forest)
-│       ├── tiffin_forest.ipynb                # Executed notebook (Tasks 1–4)
-│       ├── tiffin_orders.csv                  # 3,000-row Ahmedabad tiffin dataset
-│       ├── tree_vs_forest.csv                 # Single tree vs 100-tree forest
-│       ├── forest_tuning.csv                  # 16-combo OOB & test accuracy grid
-│       ├── forest_heatmap.png                 # Test accuracy heatmap
-│       ├── tiffin_importance.png              # Best OOB forest feature importances
-│       ├── tiffin_late_rf.joblib              # Saved best OOB Random Forest model
-│       └── README.md                          # Session 13 summary and results
+│   ├── Session-13/                            # Classification Part 4 (Random Forest)
+│   │   ├── tiffin_forest.ipynb                # Executed notebook (Tasks 1–4)
+│   │   ├── tiffin_orders.csv                  # 3,000-row Ahmedabad tiffin dataset
+│   │   ├── tree_vs_forest.csv                 # Single tree vs 100-tree forest
+│   │   ├── forest_tuning.csv                  # 16-combo OOB & test accuracy grid
+│   │   ├── forest_heatmap.png                 # Test accuracy heatmap
+│   │   ├── tiffin_importance.png              # Best OOB forest feature importances
+│   │   ├── tiffin_late_rf.joblib              # Saved best OOB Random Forest model
+│   │   └── README.md                          # Session 13 summary and results
+│   └── Session-14/                            # Classification Part 5 (Support Vector Machines)
+│       ├── svm_kernels.ipynb                  # Executed notebook (Tasks 1–4)
+│       ├── svm_scaling.csv                    # Raw vs StandardScaler linear SVC
+│       ├── kernel_compare.csv                 # linear vs rbf vs poly comparison
+│       ├── kernel_boundaries.png              # 2D DecisionBoundaryDisplay comparison
+│       ├── svm_grid.csv                       # Manual 9-pair RBF tuning (no GridSearchCV)
+│       └── README.md                          # Session 14 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

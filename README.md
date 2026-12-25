@@ -282,6 +282,15 @@ ds-work/
 │   ├── Session-01/ to Session-30/             # Complete DSA sessions, labs, problems & mini-project
 │   └── assessment/                            # DSA Assessment (Sections A–D)
 │
+├── assignment-5/                              # Machine Learning Foundations Track
+│   ├── README.md                              # Assignment 5 overview and session index
+│   └── Session-02/                            # Core ML Concepts (Bias-Variance Tradeoff)
+│       ├── core_ml_concepts.ipynb             # Executed notebook (Tasks 1–4)
+│       ├── degree_rmse.csv                    # Degree 1–10 train & validation RMSE table
+│       ├── bias_variance_curve.png            # Bias-variance tradeoff plot
+│       ├── overfit_check.csv                  # One-time test check (degrees 1, 2, 10)
+│       └── README.md                          # Session 2 summary and results
+│
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets
 │
@@ -305,6 +314,7 @@ ds-work/
 | [`Data collection, Cleaning, Visualization and Analysis/`](./Data%20collection,%20Cleaning,%20Visualization%20and%20Analysis/) | 15-Session Data Collection, Cleaning, Visualization & EDA Track | NumPy, Pandas, Matplotlib, Seaborn, YData Profiling, Missingno |
 | [`assignment-3/`](./assignment-3/) | Assignment Track 3: NumPy Foundations & Data Science | NumPy, Vectorization, Memory Layout, Python 3 |
 | [`assignment-4/`](./assignment-4/) | Assignment Track 4: Data Structures & Algorithms (DSA) | Python 3, Algorithms, Data Structures |
+| [`assignment-5/`](./assignment-5/) | Assignment Track 5: Machine Learning Foundations | NumPy, Pandas, Matplotlib, Scikit-learn |
 | [`sql-assessment/`](./sql-assessment/) | TOPS Technologies Data Science M4-A1 Assessment | SQLite, Pandas, NumPy, Matplotlib, Seaborn |
 | [`food-delivery-pipeline/`](./food-delivery-pipeline/) | Food Delivery Demand & Pipeline M2-A1 Assessment | Python, Git Flow, OOP, Functional Tools |
 | [`my-movie-ratings/`](./my-movie-ratings/) | Movie Ratings Analysis & Portfolio Page | Jupyter Notebook, Pandas, Data Viz, Git LFS |

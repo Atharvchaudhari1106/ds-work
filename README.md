@@ -284,12 +284,19 @@ ds-work/
 │
 ├── assignment-5/                              # Machine Learning Foundations Track
 │   ├── README.md                              # Assignment 5 overview and session index
-│   └── Session-02/                            # Core ML Concepts (Bias-Variance Tradeoff)
-│       ├── core_ml_concepts.ipynb             # Executed notebook (Tasks 1–4)
-│       ├── degree_rmse.csv                    # Degree 1–10 train & validation RMSE table
-│       ├── bias_variance_curve.png            # Bias-variance tradeoff plot
-│       ├── overfit_check.csv                  # One-time test check (degrees 1, 2, 10)
-│       └── README.md                          # Session 2 summary and results
+│   ├── Session-02/                            # Core ML Concepts (Bias-Variance Tradeoff)
+│   │   ├── core_ml_concepts.ipynb             # Executed notebook (Tasks 1–4)
+│   │   ├── degree_rmse.csv                    # Degree 1–10 train & validation RMSE table
+│   │   ├── bias_variance_curve.png            # Bias-variance tradeoff plot
+│   │   ├── overfit_check.csv                  # One-time test check (degrees 1, 2, 10)
+│   │   └── README.md                          # Session 2 summary and results
+│   └── Session-03/                            # Data Preprocessing Part 1 (Missing Values & Encoding)
+│       ├── bike_preprocessing.ipynb           # Executed notebook (Tasks 1–4)
+│       ├── bike_listings_raw.csv              # Raw 400-row dataset with outliers & NaNs
+│       ├── bike_encoded_train.csv             # Imputed + encoded training split
+│       ├── bike_prep_train.csv                # ColumnTransformer train output (0 NaNs)
+│       ├── bike_prep_test.csv                 # ColumnTransformer test output (0 NaNs)
+│       └── README.md                          # Session 3 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

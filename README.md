@@ -335,15 +335,22 @@ ds-work/
 │   │   ├── error_bands.csv                    # Absolute error bands & relative RMSE
 │   │   ├── overfit_detection.csv              # Clean vs 30-noise-column overfitting check
 │   │   └── README.md                          # Session 7 summary and results
-│   └── Session-08/                            # Regression Algorithms Part 3 (Polynomial Regression)
-│       ├── mpg_polynomial.ipynb               # Executed notebook (Tasks 1–4)
-│       ├── mpg_linear_fit.png                 # Straight-line fit on mpg vs horsepower
-│       ├── mpg_curves.png                     # Linear, quadratic & cubic curves
-│       ├── degree_scores.csv                  # Degree 1–10 train & test RMSE
-│       ├── degree_curve.png                   # Degree vs RMSE curve
-│       ├── coef_growth.csv                    # Max |coef_| for degrees 1–10
-│       ├── coef_growth.png                    # Log-scale coefficient growth chart
-│       └── README.md                          # Session 8 summary and results
+│   ├── Session-08/                            # Regression Algorithms Part 3 (Polynomial Regression)
+│   │   ├── mpg_polynomial.ipynb               # Executed notebook (Tasks 1–4)
+│   │   ├── mpg_linear_fit.png                 # Straight-line fit on mpg vs horsepower
+│   │   ├── mpg_curves.png                     # Linear, quadratic & cubic curves
+│   │   ├── degree_scores.csv                  # Degree 1–10 train & test RMSE
+│   │   ├── degree_curve.png                   # Degree vs RMSE curve
+│   │   ├── coef_growth.csv                    # Max |coef_| for degrees 1–10
+│   │   ├── coef_growth.png                    # Log-scale coefficient growth chart
+│   │   └── README.md                          # Session 8 summary and results
+│   └── Session-09/                            # Regularization Techniques Part 1 (L1 & L2)
+│       ├── mpg_regularization.ipynb           # Executed notebook (Tasks 1–4)
+│       ├── regularization_compare.csv         # Linear vs Ridge vs Lasso vs ElasticNet
+│       ├── coef_shrinkage.png                 # Sorted |coef_| + 1e-6 log-scale plot
+│       ├── lasso_alpha_sweep.png              # 2-panel Lasso alpha sweep
+│       ├── mpg_lasso.joblib                   # Saved best Lasso model
+│       └── README.md                          # Session 9 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

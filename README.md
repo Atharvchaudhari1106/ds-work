@@ -320,14 +320,21 @@ ds-work/
 │   │   ├── area_vs_units.png                  # Scatter + OLS regression line plot
 │   │   ├── cost_curve.png                     # Manual MSE cost vs slope curve
 │   │   └── README.md                          # Session 5 summary and results
-│   └── Session-06/                            # Regression Algorithms Part 2 (Multiple Linear Regression)
-│       ├── society_multi_regression.ipynb     # Executed notebook (Tasks 1–4)
-│       ├── coef_table.csv                     # Full model coefficients & interpretations
-│       ├── matrix_vs_sklearn.csv              # Normal equation vs sklearn verification
-│       ├── vif_before_after.csv               # VIF & NumPy MSE before/after drop
-│       ├── feature_ranking.png                # Absolute standardized coefficients bar chart
-│       ├── society_multi_model.joblib         # Saved reduced standardized model
-│       └── README.md                          # Session 6 summary and results
+│   ├── Session-06/                            # Regression Algorithms Part 2 (Multiple Linear Regression)
+│   │   ├── society_multi_regression.ipynb     # Executed notebook (Tasks 1–4)
+│   │   ├── coef_table.csv                     # Full model coefficients & interpretations
+│   │   ├── matrix_vs_sklearn.csv              # Normal equation vs sklearn verification
+│   │   ├── vif_before_after.csv               # VIF & NumPy MSE before/after drop
+│   │   ├── feature_ranking.png                # Absolute standardized coefficients bar chart
+│   │   ├── society_multi_model.joblib         # Saved reduced standardized model
+│   │   └── README.md                          # Session 6 summary and results
+│   └── Session-07/                            # Regression Model Evaluation
+│       ├── regression_evaluation.ipynb        # Executed notebook (Tasks 1–4)
+│       ├── regression_metrics.csv             # Simple vs Multiple MSE, RMSE, MAE, R²
+│       ├── residual_plots.png                 # 2×2 residual diagnostic grid
+│       ├── error_bands.csv                    # Absolute error bands & relative RMSE
+│       ├── overfit_detection.csv              # Clean vs 30-noise-column overfitting check
+│       └── README.md                          # Session 7 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

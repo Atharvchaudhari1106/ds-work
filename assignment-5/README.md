@@ -12,3 +12,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **04** | **Data Preprocessing (Part 2: Scaling, Selection, Outliers)** | [📂 Session 04](./Session-04/) | ✅ Completed |
 | **05** | **Regression Algorithms (Part 1: Regression Foundations)** | [📂 Session 05](./Session-05/) | ✅ Completed |
 | **06** | **Regression Algorithms (Part 2: Multiple Linear Regression)** | [📂 Session 06](./Session-06/) | ✅ Completed |
+| **07** | **Regression Model Evaluation** | [📂 Session 07](./Session-07/) | ✅ Completed |

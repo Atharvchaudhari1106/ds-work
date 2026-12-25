@@ -1,0 +1,6 @@
+term,coefficient,monthly_units_change
+intercept,43.73462025758516,+43.7346 units (Baseline monthly_units when all 4 features equal 0)
+flat_area_sqft,0.11912599684580341,+0.1191 units per +1 sq. ft. of flat area (holding others constant)
+carpet_area_sqft,-0.006712678973771334,-0.0067 units per +1 sq. ft. of carpet area (holding others constant)
+occupants,14.803847733368054,+14.8038 units per +1 extra occupant (holding others constant)
+ac_count,18.975192680496342,+18.9752 units per +1 extra AC unit (holding others constant)

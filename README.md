@@ -314,12 +314,20 @@ ds-work/
 │   │   ├── bike_ready_test.csv                # Final 5-feature test matrix
 │   │   ├── bike_prep_pipeline.joblib          # Serialized StandardScaler + RFE pipeline
 │   │   └── README.md                          # Session 4 summary and results
-│   └── Session-05/                            # Regression Algorithms Part 1 (Foundations)
-│       ├── society_regression.ipynb           # Executed notebook (Tasks 1–4)
-│       ├── society_units.csv                  # 300-row housing society dataset
-│       ├── area_vs_units.png                  # Scatter + OLS regression line plot
-│       ├── cost_curve.png                     # Manual MSE cost vs slope curve
-│       └── README.md                          # Session 5 summary and results
+│   ├── Session-05/                            # Regression Algorithms Part 1 (Foundations)
+│   │   ├── society_regression.ipynb           # Executed notebook (Tasks 1–4)
+│   │   ├── society_units.csv                  # 300-row housing society dataset
+│   │   ├── area_vs_units.png                  # Scatter + OLS regression line plot
+│   │   ├── cost_curve.png                     # Manual MSE cost vs slope curve
+│   │   └── README.md                          # Session 5 summary and results
+│   └── Session-06/                            # Regression Algorithms Part 2 (Multiple Linear Regression)
+│       ├── society_multi_regression.ipynb     # Executed notebook (Tasks 1–4)
+│       ├── coef_table.csv                     # Full model coefficients & interpretations
+│       ├── matrix_vs_sklearn.csv              # Normal equation vs sklearn verification
+│       ├── vif_before_after.csv               # VIF & NumPy MSE before/after drop
+│       ├── feature_ranking.png                # Absolute standardized coefficients bar chart
+│       ├── society_multi_model.joblib         # Saved reduced standardized model
+│       └── README.md                          # Session 6 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

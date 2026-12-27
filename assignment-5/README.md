@@ -27,3 +27,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **19** | **Model Evaluation & Improvement (Part 2: Hyperparameter Tuning)** | [📂 Session 19](./Session-19/) | ✅ Completed |
 | **20** | **Time Series Analysis - Intro** | [📂 Session 20](./Session-20/) | ✅ Completed |
 | **21** | **Time Series (ML Forecasting for a Kirana Store)** | [📂 Session 21](./Session-21/) | ✅ Completed |
+| **22** | **End-to-End Case Study: NBFC Loan Default Prediction** | [📂 Session 22](./Session-22/) | ✅ Completed |

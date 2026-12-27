@@ -434,13 +434,21 @@ ds-work/
 │   │   ├── arima_compare.csv                  # AR(2), MA(2), ARMA(1,1), ARIMA(1,1,1) RMSE
 │   │   ├── flights_forecasts.png              # 24-month forecast comparison vs actuals
 │   │   └── README.md                          # Session 20 summary and results
-│   └── Session-21/                            # Time Series (ML Forecasting for a Kirana Store)
-│       ├── kirana_forecast.ipynb              # Executed notebook (Tasks 1–4 + chart)
-│       ├── kirana_features.csv                # 731 daily rows + leak-free lag/rolling features
-│       ├── rf_predictions.csv                 # 90-day test forecasts (naive, RF, XGBoost)
-│       ├── kirana_forecast.png                # 90-day actual vs 3 forecasts plot
-│       ├── kirana_forecast_metrics.csv        # Custom NumPy MAE, RMSE, MAPE, SMAPE
-│       └── README.md                          # Session 21 summary and results
+│   ├── Session-21/                            # Time Series (ML Forecasting for a Kirana Store)
+│   │   ├── kirana_forecast.ipynb              # Executed notebook (Tasks 1–4 + chart)
+│   │   ├── kirana_features.csv                # 731 daily rows + leak-free lag/rolling features
+│   │   ├── rf_predictions.csv                 # 90-day test forecasts (naive, RF, XGBoost)
+│   │   ├── kirana_forecast.png                # 90-day actual vs 3 forecasts plot
+│   │   ├── kirana_forecast_metrics.csv        # Custom NumPy MAE, RMSE, MAPE, SMAPE
+│   │   └── README.md                          # Session 21 summary and results
+│   └── Session-22/                            # End-to-End Case Study: NBFC Loan Default
+│       ├── nbfc_loan_case_study.ipynb         # Executed notebook (Tasks 1–4 + ROC chart)
+│       ├── nbfc_loans_raw.csv                 # 5,000-row raw NBFC dataset (missing + outliers)
+│       ├── nbfc_train_test.npz                # Leak-free preprocessed train/test arrays
+│       ├── nbfc_roc.png                       # ROC curves with ROC-AUC (LR vs RF)
+│       ├── top_risk_factors.csv               # Top 5 Random Forest feature importances
+│       ├── nbfc_final_model.joblib            # Saved best model (LogisticRegression)
+│       └── README.md                          # Session 22 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

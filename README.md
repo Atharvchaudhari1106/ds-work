@@ -408,13 +408,22 @@ ds-work/
 │   │   ├── fraud_pr.png                       # PR curves with AP + no-skill baseline
 │   │   ├── fraud_eval_summary.csv             # Dummy vs LR vs RF + best_for column
 │   │   └── README.md                          # Session 17 summary and results
-│   └── Session-18/                            # Model Evaluation Part 1 (Cross Validation)
-│       ├── recharge_cv.ipynb                  # Executed notebook (Tasks 1–4)
+│   ├── Session-18/                            # Model Evaluation Part 1 (Cross Validation)
+│   │   ├── recharge_cv.ipynb                  # Executed notebook (Tasks 1–4)
+│   │   ├── recharge_churn.csv                 # 4,000-row recharge churn dataset
+│   │   ├── holdout_f1.csv                     # Test F1 across seeds 0..4 + min/max/std
+│   │   ├── kfold_vs_stratified.csv            # KFold vs StratifiedKFold on sorted data
+│   │   ├── best_fold_choice.csv               # 3 vs 5 vs 10 fold CV selection
+│   │   └── README.md                          # Session 18 summary and results
+│   └── Session-19/                            # Model Evaluation Part 2 (Hyperparameter Tuning)
+│       ├── recharge_tuning.ipynb              # Executed notebook (Tasks 1–4 + chart)
 │       ├── recharge_churn.csv                 # 4,000-row recharge churn dataset
-│       ├── holdout_f1.csv                     # Test F1 across seeds 0..4 + min/max/std
-│       ├── kfold_vs_stratified.csv            # KFold vs StratifiedKFold on sorted data
-│       ├── best_fold_choice.csv               # 3 vs 5 vs 10 fold CV selection
-│       └── README.md                          # Session 18 summary and results
+│       ├── svm_grid_results.csv               # SVM Pipeline GridSearchCV results
+│       ├── imbalance_compare.csv              # As-is vs class_weight vs SMOTE metrics
+│       ├── tuning_gap.csv                     # Train vs CV vs Test F1 generalization gap
+│       ├── churn_final.joblib                 # Saved best-generalizing pipeline (SVM)
+│       ├── tuning_comparison.png              # Imbalance & generalization-gap chart
+│       └── README.md                          # Session 19 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

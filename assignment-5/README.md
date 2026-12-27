@@ -24,3 +24,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **16** | **Classification Evaluation Metrics (Part 1)** | [📂 Session 16](./Session-16/) | ✅ Completed |
 | **17** | **Classification Evaluation Metrics (Part 2)** | [📂 Session 17](./Session-17/) | ✅ Completed |
 | **18** | **Model Evaluation & Improvement (Part 1: Cross Validation)** | [📂 Session 18](./Session-18/) | ✅ Completed |
+| **19** | **Model Evaluation & Improvement (Part 2: Hyperparameter Tuning)** | [📂 Session 19](./Session-19/) | ✅ Completed |

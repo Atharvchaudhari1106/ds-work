@@ -1,0 +1,5 @@
+model,order,input_series,test_rmse_passengers
+MA(2),"(0, 0, 2)",log_diff,78.70536226425965
+"ARMA(1,1)","(1, 0, 1)",log_diff,89.2220402912377
+AR(2),"(2, 0, 0)",log_diff,91.68204862097184
+"ARIMA(1,1,1)","(1, 1, 1)",log,126.15653463080058

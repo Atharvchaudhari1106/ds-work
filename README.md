@@ -424,16 +424,23 @@ ds-work/
 │   │   ├── churn_final.joblib                 # Saved best-generalizing pipeline (SVM)
 │   │   ├── tuning_comparison.png              # Imbalance & generalization-gap chart
 │   │   └── README.md                          # Session 19 summary and results
-│   └── Session-20/                            # Time Series Analysis - Intro
-│       ├── flights_timeseries.ipynb           # Executed notebook (Tasks 1–4 + charts)
-│       ├── flights.csv                        # 144-month airline passengers dataset
-│       ├── flights_decomposition.png          # 5-row multiplicative decomposition + YoY %
-│       ├── flights_quarterly.csv              # Quarterly totals via resample('QS').sum()
-│       ├── flights_smoothing.png              # Rolling mean (12m) vs EWM (span=12)
-│       ├── adf_results.csv                    # ADF stationarity tests across 4 versions
-│       ├── arima_compare.csv                  # AR(2), MA(2), ARMA(1,1), ARIMA(1,1,1) RMSE
-│       ├── flights_forecasts.png              # 24-month forecast comparison vs actuals
-│       └── README.md                          # Session 20 summary and results
+│   ├── Session-20/                            # Time Series Analysis - Intro
+│   │   ├── flights_timeseries.ipynb           # Executed notebook (Tasks 1–4 + charts)
+│   │   ├── flights.csv                        # 144-month airline passengers dataset
+│   │   ├── flights_decomposition.png          # 5-row multiplicative decomposition + YoY %
+│   │   ├── flights_quarterly.csv              # Quarterly totals via resample('QS').sum()
+│   │   ├── flights_smoothing.png              # Rolling mean (12m) vs EWM (span=12)
+│   │   ├── adf_results.csv                    # ADF stationarity tests across 4 versions
+│   │   ├── arima_compare.csv                  # AR(2), MA(2), ARMA(1,1), ARIMA(1,1,1) RMSE
+│   │   ├── flights_forecasts.png              # 24-month forecast comparison vs actuals
+│   │   └── README.md                          # Session 20 summary and results
+│   └── Session-21/                            # Time Series (ML Forecasting for a Kirana Store)
+│       ├── kirana_forecast.ipynb              # Executed notebook (Tasks 1–4 + chart)
+│       ├── kirana_features.csv                # 731 daily rows + leak-free lag/rolling features
+│       ├── rf_predictions.csv                 # 90-day test forecasts (naive, RF, XGBoost)
+│       ├── kirana_forecast.png                # 90-day actual vs 3 forecasts plot
+│       ├── kirana_forecast_metrics.csv        # Custom NumPy MAE, RMSE, MAPE, SMAPE
+│       └── README.md                          # Session 21 summary and results
 │
 ├── notebooks/                                 # General exploratory data analysis (EDA)
 ├── data/                                      # Shared raw and processed datasets

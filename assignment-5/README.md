@@ -26,3 +26,4 @@ This folder contains Machine Learning coursework, notebooks, datasets, visualiza
 | **18** | **Model Evaluation & Improvement (Part 1: Cross Validation)** | [📂 Session 18](./Session-18/) | ✅ Completed |
 | **19** | **Model Evaluation & Improvement (Part 2: Hyperparameter Tuning)** | [📂 Session 19](./Session-19/) | ✅ Completed |
 | **20** | **Time Series Analysis - Intro** | [📂 Session 20](./Session-20/) | ✅ Completed |
+| **21** | **Time Series (ML Forecasting for a Kirana Store)** | [📂 Session 21](./Session-21/) | ✅ Completed |
